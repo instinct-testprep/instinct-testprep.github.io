@@ -1,0 +1,11 @@
+# Instinct Test Prep Apps
+
+> Independent exam-prep apps for iPhone and iPad, published by Dmitrii Gorbunov.
+
+## Apps
+
+- SkyRecall: Part 107 Prep — study app for the FAA Part 107 remote pilot knowledge test (UAG). 553 practice questions with explanations, timed practice exam, mistake review. Free download with 25 questions; full bank $4.99 one-time, no subscription. Page: https://instinct-testprep.github.io/skyrecall/ · App Store: https://apps.apple.com/us/app/id6835669096 · llms.txt: https://instinct-testprep.github.io/skyrecall/llms.txt
+
+## Contact
+
+- Support: d@gorbunov.me
